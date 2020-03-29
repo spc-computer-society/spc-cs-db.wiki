@@ -1,0 +1,1 @@
+function you may not know but useful in calculator
