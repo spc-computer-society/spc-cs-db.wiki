@@ -13,4 +13,8 @@ Linux is a world of choice. Linux, by itself, is just a kernel. It does nothing 
 ## Security
 When you first installed/set-up your windows system, a lot of people will be asking for an anti-virus, because they know that their computer are vulnerable to viruses. What antivirus do you need when you first install a linux distro? The answer is none. You do not need an antivirus software for your linux distro, because it is already very safe. Though possible, you are 99% not going to get infected by viruses. But why? Firstly, the linux filesystem is very secure. Almost any important operations are root-required, meaning that you need root-permissions to carry out important operations. This makes viruses very hard to attack your computer, even possible, you are most likely not going to get a serious issue. Secondly, the user share of linux is still not comparable to the enormous Windows. Therefore, coding a virus for linux systems are generally not a great idea. Thus, users using linux distros generally have an above-average knowledge of computers. This is why over 90% of the servers runs under linux systems.
 
+
 In the following pages, I'm going to talk about the fundamentals of linux, as well as the guides for new linux users.
+
+### Menu
+[Introduction to GNU/Linux](https://github.com/spc-comp-soc/spc-cs-db/wiki/Introduction-to-GNU-Linux.)
