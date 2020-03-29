@@ -18,4 +18,4 @@ Lbl 1:
 
 ClrMemory:?→A:?→B:?→C:C<sup>-1</sup>(B-A→D:Goto 0
 
-[How to use] ()
+[How to use1] ()
