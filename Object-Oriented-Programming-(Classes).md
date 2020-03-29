@@ -4,8 +4,7 @@ Classes are, in essence ,a blueprint which allows something to be built.
 
 Take a look at the following Java example:
 
-`
-package spc.compsoc.example;
+`package spc.compsoc.example;
 
 public class Car{
   private String name;
