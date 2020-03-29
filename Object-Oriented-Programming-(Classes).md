@@ -21,4 +21,4 @@ public class Car{
   }
 }
 ```
-This ```Car``` class
+This ```Car``` class contains two things, a name and a colour. These are called the **properties** or the **attributes** of the class. The class also contains two functions which allow you to get the name and the colour respectively, and these are called the **methods** of a class.
