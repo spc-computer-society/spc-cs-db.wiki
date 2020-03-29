@@ -1,1 +1,1 @@
-Welcome to the comp-soc-knowledge-base wiki!
+Welcome to St. Paul's College's Computer Society knowledge base!
