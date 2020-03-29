@@ -9,4 +9,4 @@ When we look up what Object-Oriented Programming is, we often come upon things l
 
 That's a rather dense passage, and may be incomprehensible to people who do not know OOP is. To demystify what it is, let us try to explain it in simpler terms.
 
-Object-Oriented Programming is a way of programming that relies on "objects", things that contain data and <link functions page here>. 
+Object-Oriented Programming is a way of programming that relies on "objects", things that contain data and </link functions page here/>.  Programs are (mostly) written in terms of classes, which are templates to make objects from.
