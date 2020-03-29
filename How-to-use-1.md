@@ -16,3 +16,11 @@ Using trapezoidal rule with 3 sub-intervals to find an approximate value of ∫<
 
 6. Output is the height first, then output the approximate value     /* in this case, the height is 0.5 and the ans is 7.2188 (M1 4 d.p !!!)  */
 
+
+
+
+
+_DSE M1 tip: to get the step mark, you only have to write (1/2)[(b-a)/sub-intervals][f(a)+f()+...+fa(b)] and no need to draw a table with f(X)._
+
+_So height is outputted for you ;)_
+
