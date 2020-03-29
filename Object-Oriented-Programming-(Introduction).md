@@ -11,4 +11,4 @@ That's a rather dense passage, and may be incomprehensible to people who do not 
 
 Object-Oriented Programming is a way of programming that relies on "objects", things that contain data and </link functions page here/>.  Programs are (mostly) written in terms of classes, which are templates to make objects from.
 
-In the next few wiki pages, I am going to explain what classes, objects and other miscellaneous things about Object-Oriented Programming. 
+In the next few wiki pages, I am going to explain what classes, objects are and other miscellaneous things about Object-Oriented Programming. 
