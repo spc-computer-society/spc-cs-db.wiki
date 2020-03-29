@@ -1,6 +1,6 @@
 # Calc Prog
-[Introduction ](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Introduction))
+[Trapezodial Rule 79 bytes ](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Introduction))
 
-[Classes](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Classes))
+[no name yet](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Classes))
 
-[Static methods](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Static-methods))
+[wrong links](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Static-methods))
