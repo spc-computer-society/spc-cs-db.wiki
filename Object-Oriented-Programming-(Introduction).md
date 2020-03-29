@@ -1,6 +1,6 @@
 Introduction to Object-Oriented Programming (OOP)
 
-1.Introducing OOP
+**1.Introducing OOP**
 
 When we look up what Object-Oriented Programming is, we often come upon things like:
 
