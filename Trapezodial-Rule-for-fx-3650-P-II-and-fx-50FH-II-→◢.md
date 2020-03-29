@@ -4,7 +4,7 @@ For A→X To B Step D:
 
 /*Your function Here */ →Y:
 
-If(X=A)+(X=B):                       //Interesting use of OR in calc
+If(X=A)+(X=B):  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Interesting use of OR in calc`
 
 Then Y**M+**:
 
