@@ -18,4 +18,4 @@ Lbl 1:
 
 ClrMemory:?→A:?→B:?→C:C<sup>-1</sup>(B-A→D:Goto 0
 
-[How to use1] (https://github.com/spc-comp-soc/spc-cs-db/wiki/How-to-use-1)
+[How to use1](https://github.com/spc-comp-soc/spc-cs-db/wiki/How-to-use-1)
