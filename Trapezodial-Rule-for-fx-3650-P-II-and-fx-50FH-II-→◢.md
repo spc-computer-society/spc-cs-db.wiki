@@ -1,5 +1,21 @@
 Goto 1: Lbl 0:
+
 For A→X To B Step D:
+
 /*Your function Here */ →Y:
+
 If(X=A)+(X=B):                       //Interesting use of OR in calc
-Then Y**M+**
+
+Then Y**M+**:
+
+Else 2Y**M+**:
+
+IfEnd:Next:
+
+D◢.5DM◢
+
+Lbl 1:
+
+ClrMemory:?→A:?→B:?→C:C<sup>-1</sup>(B-A→D:Goto 0
+
+[How to use] ()
