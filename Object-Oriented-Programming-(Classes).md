@@ -3,8 +3,8 @@
 Classes are, in essence ,a blueprint which allows something to be built. 
 
 Take a look at the following Java example:
-
-``package spc.compsoc.example;
+```java
+package spc.compsoc.example;
 
 public class Car{
   private String name;
@@ -19,4 +19,4 @@ public class Car{
   public String getColour(){
     return colour;
   }
-}``
+}```
