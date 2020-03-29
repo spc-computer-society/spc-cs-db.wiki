@@ -1,1 +1,1 @@
-[Introduction to GNU/Linux](https://github.com/spc-comp-soc/spc-cs-db/wiki/Introduction-to-GNU-Linux.)
+[GNU/Linux](https://github.com/spc-comp-soc/spc-cs-db/wiki/Introduction-to-GNU-Linux.)
