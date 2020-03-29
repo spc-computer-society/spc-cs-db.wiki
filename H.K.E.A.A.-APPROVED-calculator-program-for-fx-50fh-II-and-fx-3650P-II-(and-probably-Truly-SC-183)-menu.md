@@ -8,7 +8,7 @@ this page serves to provide calculator program written by ourselves, we are stri
 
 [read this before prog](https://github.com/spc-comp-soc/spc-cs-db/wiki/read-this-before-prog)
 
-[do you know?]()
+[do you know?](https://github.com/spc-comp-soc/spc-cs-db/wiki/do-you-know%3F)
 
 `M1`
 
