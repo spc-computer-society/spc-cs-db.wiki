@@ -11,4 +11,4 @@ Founders:
 
 GNU/Linux
 
-Calculator prgrammes
+[Calculator prgrammes](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calculator-Program-MENU)
