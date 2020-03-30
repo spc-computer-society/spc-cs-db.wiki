@@ -6,5 +6,16 @@ Static methods allow you to put code which is distinct from the objects you crea
 
 Take the following Java code as an example:
 ```java
+import java.util.concurrent.atomic.AtomicInteger;
 public class StaticTest{
+  public static void main(String[] args){
+  System.out.println(Factory.nextId());
+  }
+}
+public class Factory{
+  private static AtomicInteger ai = new AtomicInteger(0);
+  public static int nextId(){
+    return ai.getAndIncrement();
+  }
+}
 ```
