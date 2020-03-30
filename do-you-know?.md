@@ -4,3 +4,4 @@
 
 
 
+You can only run `Prog` and `FMLA` in `mode 1` only.
