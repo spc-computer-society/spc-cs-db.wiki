@@ -4,5 +4,11 @@ Here,Computer Society has collected some useful information about several topics
 
 Feel free to contribute.
 
-
 Founders:
+
+### Menu
+OOP
+
+GNU/Linux
+
+Calculator prgrammes
