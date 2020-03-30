@@ -1,4 +1,4 @@
-# OOP-Menu
+### Menu
 [Introduction ](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Introduction))
 
 [Classes](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Classes))
