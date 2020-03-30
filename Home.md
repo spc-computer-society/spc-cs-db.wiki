@@ -5,6 +5,7 @@ Here,Computer Society has collected some useful information about several topics
 Feel free to contribute.
 
 Founders:
+Bots-Inc#comp-soc-db
 
 ### Menu
 [Object-Oriented Prgramming](https://github.com/spc-comp-soc/spc-cs-db/wiki/OOP-Menu)
