@@ -7,7 +7,7 @@ Feel free to contribute.
 Founders:
 
 ### Menu
-OOP
+[Object-Oriented Prgramming](https://github.com/spc-comp-soc/spc-cs-db/wiki/OOP-Menu)
 
 GNU/Linux
 
