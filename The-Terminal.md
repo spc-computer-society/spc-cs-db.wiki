@@ -80,9 +80,11 @@ Changing to child directory “Downloads” using relative path
 `cd Downloads`
 
 Changing to directory “/usr/bin/” using absolute path
+
 `cd /usr/bin`
 
 Falling back to parent directory
+
 `cd ..`
 
 Note: 
@@ -92,10 +94,12 @@ Use tab to autocomplete if there is 1 option. Double tab to show all options whe
 The ls command stands for list. It lists all files and directories in the current path.
 
 Normal listing
-ls
+
+`ls`
 
 Listing all files including hidden files in the form of detailed lists
-ls -al
+
+`ls -al`
 
 Note: 
 The -a flag stands for all, which shows all files/directories including hidden files (files starting with “.”)
@@ -107,8 +111,10 @@ The man command stands for “manual”. It outputs the menu of a command if pos
 It will raise an exception if there is no manual available.
 
 Outputting the manual of command “dd”
-man dd
-Example output
+
+`man dd`
+
+```Example output
 DD(1)                              User Commands                             DD(1)
 
 NAME
@@ -121,22 +127,26 @@ SYNOPSIS
 DESCRIPTION
        Copy a file, converting and formatting according to the operands.
 
-etc…
+etc…```
 
 ### cp
 The cp command stands for “copy”. Source and Destination paths are required.
 
 Copying file “Downloads/test.txt” to “”Documents/TestFolder/”
-cp Downloads/test.txt Documents/TestFolder/
+
+`cp Downloads/test.txt Documents/TestFolder/`
 
 Copying directory “CopyFolder/” to “Documents/TestFolder/”
-cp -r CopyFolder Documents/TestFolder/
+
+`cp -r CopyFolder Documents/TestFolder/`
 
 Copying multiple files to “Documents/TestFolder/”
-cp apple.txt banana.jar pear.py Documents/TestFolder/
+
+`cp apple.txt banana.jar pear.py Documents/TestFolder/`
 
 Copying all files in the current directory with the extension “.txt” to “Documents/TestFolder/”
-cp *.txt Documents/TestFolder/
+
+`cp *.txt Documents/TestFolder/`
 
 ### mv
 The mv command stands for “move”. It moves files and directories with the given source and destination.
@@ -147,74 +157,209 @@ The usage is similar to the cp command. Please refer to the above.
 The rm command stands for “remove”. It removes files or directories.
 
 Removing a file “apple.txt”
-rm apple.txt
+
+`rm apple.txt`
 
 Removing a directory “TestFolder”
-rm -r TestFolder
+
+`rm -r TestFolder`
 
 Forcefully removing a file/directory
-rm -f file.txt
-rm -rf folder
+
+`rm -f file.txt`
+
+`rm -rf folder`
 
 ### sudo
 The sudo command stands for “superuser do”. Since some system files need root privileges to access, running commands related to system files (usually files outside your home directory) requires root privileges. Otherwise, an exception of “permission denied” may be raised. Some commands will always require root privilege (e.g. apt install, apt remove). Please be reminded that using sudo will require sudoer’s password.
 
 Adding “sudo” in front of a command will give root privileges to the user executing the command.
 Example:
-sudo apt install vim
-sudo nano /etc/fstab
-sudo su
-sudo rm -rf /lib/TestFolder
+
+`sudo apt install vim`
+
+`sudo nano /etc/fstab`
+
+`sudo su`
+
+`sudo rm -rf /lib/TestFolder`
+
 Tip: if you forgot to add in sudo in your previous command, you can quickly add it in by using command “sudo !!”
 apt install vim
-sudo !!
+
+`sudo !!`
 
 Exceptions:
 You cannot sudo cd into a locked directory, because it does not make sense theoretically.
 Example:
-sudo cd /root
-sudo cd /boot/efi
+
+`sudo cd /root`
+
+`sudo cd /boot/efi`
+
 You will have to login to root user to access those directories.
-sudo su or su
-cd /root
-cd /boot/efi
+
+`sudo su` or `su`
+
+`cd /root`
+
+`cd /boot/efi`
 
 ### nano/vim
 Nano and Vim are CLI-based text editors with their pros and cons. Nano is very user-friendly, commands with descriptions are stated on the bottom. Vim is not beginner-friendly on the other hand, but it is more efficient when you know the hotkeys. For beginners, nano is highly recommended while vim will most likely only going to cause you trouble.
 
 Nano and Vim can be used to open any file.
-nano apple.txt
-vim data.json
+
+`nano apple.txt`
+
+`vim data.json`
+
 Note: when modifying root-level files, root privileges are usually required.
-sudo nano /etc/sddm.conf
+
+`sudo nano /etc/sddm.conf`
 
 ### apt
 Apt stands for “Aptitude”. It is the package manager for all Debian/Ubuntu based distros. Most of the actions need root privileges (exceptions: search, list)
 Note: apt-get is the older version of apt, they basically do the same thing.
 
 Installing package “vim”
-sudo apt install vim
+
+`sudo apt install vim`
 
 Removing package “vim”
-sudo apt remove vim
+
+`sudo apt remove vim`
 
 Updating local database
-sudo apt update
+
+`sudo apt update`
 
 Upgrading local packages according to the local database
-sudo apt upgrade
+
+`sudo apt upgrade`
 
 Doing the above 2 together
-sudo apt update && sudo apt upgrade
+
+`sudo apt update && sudo apt upgrade`
 
 Listing all installed packages and grepping packages with keyword “vim”
-apt list | grep vim
+
+`apt list | grep vim`
 
 Searching package with keyword “vim” in the repository
-apt search vim
+
+`apt search vim`
 
 Removing unnecessary packages (Orphaned packages)
-sudo apt autoremove
+
+`sudo apt autoremove`
+
+### pacman
+Pacman is the package for all Arch Linux based distros. It is known for its efficiency and stability. However, it is not as user-friendly as its counterparts such as apt and dnf. Again, root privileges are usually required for most of the operations.
+
+Installing package “vim”
+
+`sudo pacman -S vim`
+
+Removing package “vim”
+
+`sudo pacman -R vim`
+
+Removing package “vim” with unnecessary dependencies and config files
+
+`sudo pacman -Rns vim`
+
+Updating local database
+
+`sudo pacman -Sy`
+
+Upgrading local packages according to the database
+
+`sudo pacman -Su`
+
+Performing the above 2 together
+
+`sudo pacman -Syu`
+
+Same as above, but with force syncing and allowing downgrades
+
+`sudo pacman -Syyuu`
+
+Listing all installed packages and grepping packages with keyword “vim”
+
+`pacman -Qs vim`
+
+Searching package with keyword “vim” in the repository
+
+`pacman -Ss vim`
+
+Removing cache
+
+`sudo pacman -Sc`
+
+Force removing all cache
+
+`sudo pacman -Scc`
+
+### su
+The su command stands for “switch user”. If the argument is left blank, it will be root user by default.
+
+Switching to user root
+
+`su`
+
+`sudo su`  # This allows sudoers to access root account without such 
+account’s password.
+
+Switching to user “charles”
+
+`su charles`
+
+`sudo su charles`
+
+### tar
+The tar command uncompresses a tarball file (e.g. .tar.gz, .tar.xz).
+
+Uncompressing “tarfile.tar.gz”
+
+`tar -xzvf tarfile.tar.gz`
+
+### unzip
+The unzip command unzips a zip file(.zip)
+
+Unzipping “zipfile.zip”
+
+`unzip zipfile.zip`
+
+### inxi
+The inxi shows detailed system information including your hardware and network.
+
+Showing cpu information
+
+`inxi -c`
+
+Showing full information with maximum level(3) of detailness, covering sensitive information and including administrative information
+
+`inxi -Fxxxza`
+
+### alias
+The alias command sets aliases for commands.
+
+Setting alias “sd” for command “shutdown”.
+
+`alias sd=’shutdown’`
+
+`alias newfile=’nano newfile.txt’`
+
+### mount/umount
+The mount and umount commands mounts and unmounts partitions.
+
+Mounting and unmounting /dev/sdb1 on /mnt
+
+`sudo mount /dev/sdb1 /mnt`
+
+`sudo umount /dev/sdb1`
+
 
 
 # Addendum
