@@ -76,6 +76,7 @@ ifconfig --- another utility for showing internet information(Older version of i
 The cd command stands for “change directory”. It is one of the most commonly used commands. 
 
 Changing to child directory “Downloads” using relative path
+
 `cd Downloads`
 
 Changing to directory “/usr/bin/” using absolute path
