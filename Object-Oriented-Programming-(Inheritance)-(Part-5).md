@@ -18,3 +18,13 @@ public class MilkWarmer extends Pot{
 This may seem reasonable at first, but it has problems. What happens when we try to do a ```new MilkWarmer().cook(Collections.of(new Food("Squid")))``` ? Clearly, a milk warmer cannot cook squid. As a MilkWarmer **is not a** pot, we should not use inheritance for this.
 
 How about a Car? Should it extend ```Wheel```, ```Accelerator``` and ```FuelTank```? Since it is none of the above, we cannot use inheritance. To solve this problem, we must instead use a technique known as **composition**. Composition sets the classes you want to extend initially as the properties of that class. You can then use these properties to do what you want to do.
+```java
+public class Car{
+  private Wheel wheel;
+  private Accelerator accel;
+  private FuelTank ft;
+  public void refill(int amount){
+    ft.refill(amounr);
+  }
+  //snip remaining...
+}
