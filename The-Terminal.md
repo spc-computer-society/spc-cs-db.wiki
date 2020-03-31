@@ -71,7 +71,7 @@ reboot --- reboots the computer
 ip --- shows internet information  
 ifconfig --- another utility for showing internet information(Older version of ip)  
 
-#Detailed Explanation of some Commands
+# Detailed Explanation of some Commands
 ### cd 
 The cd command stands for “change directory”. It is one of the most commonly used commands. 
 
