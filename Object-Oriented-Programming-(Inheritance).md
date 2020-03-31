@@ -15,4 +15,5 @@ public class GamingPhone **extends** Phone{
   public void playGame(String name){
     App.tryUse(name);
   }
-}```
+}
+```
