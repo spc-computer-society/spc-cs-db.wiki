@@ -20,3 +20,24 @@ public class PoliceOnlyPhone extends Phone{
   }
 }
 ```
+If we decide to test our PoliceOnlyPhone by the code below:
+```java
+public class Test{
+  public static void main(String[] args){
+    PoliceOnlyPhone pop = new PoliceOnlyPhone();
+    pop.call(0);
+  }
+}
+```
+Only Police.informImmediate() is executed. However, if we do want the superclass's code to run before our own, we can use:
+```java
+public class LogNumbersPhone extends Phone{
+  @Override
+  public void call(int num){
+    super.call(num);
+    System.out.println(num + " is called.");
+  }
+}
+```
+We used the **super** to refer to the superclass and use the superclass's code.
+That way, we can run both sections of code within the same method. It is particularly useful when the superclass initializes some piece of data that we want to initialize as well.  
