@@ -5,4 +5,7 @@ Encapsulation is, essentially, data hiding. It prevents others which have this o
 First, encapsulation is often provided by several **access modifiers** such as ```public```, ```private``` and possibly ```protected```. ```public``` properties can be accessed by outside code directly and often can be modified. This may make your object invalid if something which you assume is within a range may be changed. ```public``` methods can also be used directly. It is generally preferable to **expose** more public methods to change properties as you can do input checks before modifying values. ```private``` methods and properties can only be used within the class and cannot be accessed from outside code. ```protected```, if it is present, allows subclass to see and use the declared methods and properties.    
 Consider the following:
 ```java
+public class Point{
+  
+}
 ```
