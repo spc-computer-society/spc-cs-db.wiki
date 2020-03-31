@@ -29,3 +29,4 @@ public class Car{
   //snip remaining...
 }
 ```
+Unlike inheritance, composition shows a **has-a** relationship. A car **has a** wheel (probably more than one, but oh well), a fuel Tank and many other components, but a car **is not a** wheel, or a fuel tank.
