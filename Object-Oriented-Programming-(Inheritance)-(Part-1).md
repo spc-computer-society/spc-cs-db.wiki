@@ -35,3 +35,4 @@ This is indeed the case, and this code compiles. We can see that a subclass can 
 **Notes**:
 
 Note that in most programming languages, static methods are not part of any object and thus cannot be inherited.
+You should explicitly use them
