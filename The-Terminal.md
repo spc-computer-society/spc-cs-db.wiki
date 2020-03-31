@@ -187,6 +187,35 @@ vim data.json
 Note: when modifying root-level files, root privileges are usually required.
 sudo nano /etc/sddm.conf
 
+### apt
+Apt stands for “Aptitude”. It is the package manager for all Debian/Ubuntu based distros. Most of the actions need root privileges (exceptions: search, list)
+Note: apt-get is the older version of apt, they basically do the same thing.
+
+Installing package “vim”
+sudo apt install vim
+
+Removing package “vim”
+sudo apt remove vim
+
+Updating local database
+sudo apt update
+
+Upgrading local packages according to the local database
+sudo apt upgrade
+
+Doing the above 2 together
+sudo apt update && sudo apt upgrade
+
+Listing all installed packages and grepping packages with keyword “vim”
+apt list | grep vim
+
+Searching package with keyword “vim” in the repository
+apt search vim
+
+Removing unnecessary packages (Orphaned packages)
+sudo apt autoremove
+
+
 # Addendum
 ### Commands (Sorted in alphabetical order)
 alias --- sets aliases for commands  
