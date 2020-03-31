@@ -15,6 +15,3 @@ When you first installed/set-up your windows system, a lot of people will be ask
 
 
 In the following pages, I'm going to talk about the fundamentals of linux, as well as the guides for new linux users.
-
-### Menu
-[Introduction to GNU/Linux](https://github.com/spc-comp-soc/spc-cs-db/wiki/Introduction-to-GNU-Linux.)
