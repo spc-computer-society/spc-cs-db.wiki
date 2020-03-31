@@ -3,4 +3,4 @@
 
 [Linux Distributions](https://github.com/spc-comp-soc/spc-cs-db/wiki/Linux-Distributions)
 
-[Using the Terminal](https://github.com/spc-comp-soc/spc-cs-db/wiki/Terminal)
+[Using the Terminal](https://github.com/spc-comp-soc/spc-cs-db/wiki/The-Terminal)
