@@ -114,20 +114,20 @@ Outputting the manual of command “dd”
 
 `man dd`
 
-```Example output
-DD(1)                              User Commands                             DD(1)
+`Example output`
+`DD(1)                              User Commands                             DD(1)`
 
-NAME
-       dd - convert and copy a file
+`NAME`
+       `dd - convert and copy a file`
 
-SYNOPSIS
-       dd [OPERAND]...
-       dd OPTION
+`SYNOPSIS`
+       `dd [OPERAND]...`
+       `dd OPTION`
 
-DESCRIPTION
-       Copy a file, converting and formatting according to the operands.
+`DESCRIPTION`
+       `Copy a file, converting and formatting according to the operands.`
 
-etc…```
+`etc…`
 
 ### cp
 The cp command stands for “copy”. Source and Destination paths are required.
