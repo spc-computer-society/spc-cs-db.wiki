@@ -72,6 +72,41 @@ At first glance, the CLI might seem horrendous and old-fashioned. However, when 
 * ifconfig --- another utility for showing internet information(Older version of ip)  
 
 # Detailed Explanation of some Commands
+### sudo
+The sudo command stands for “superuser do”. Since some system files need root privileges to access, running commands related to system files (usually files outside your home directory) requires root privileges. Otherwise, an exception of “permission denied” may be raised. Some commands will always require root privilege (e.g. apt install, apt remove). Please be reminded that using sudo will require sudoer’s password.
+
+Adding “sudo” in front of a command will give root privileges to the user executing the command.
+Example:
+
+`sudo apt install vim`
+
+`sudo nano /etc/fstab`
+
+`sudo su`
+
+`sudo rm -rf /lib/TestFolder`
+
+Tip: if you forgot to add in sudo in your previous command, you can quickly add it in by using command “sudo !!”
+apt install vim
+
+`sudo !!`
+
+Exceptions:
+You cannot sudo cd into a locked directory, because it does not make sense theoretically.
+Example:
+
+`sudo cd /root`
+
+`sudo cd /boot/efi`
+
+You will have to login to root user to access those directories.
+
+`sudo su` or `su`
+
+`cd /root`
+
+`cd /boot/efi`
+
 ### cd 
 The cd command stands for “change directory”. It is one of the most commonly used commands. 
 
@@ -170,41 +205,6 @@ Forcefully removing a file/directory
 `rm -f file.txt`
 
 `rm -rf folder`
-
-### sudo
-The sudo command stands for “superuser do”. Since some system files need root privileges to access, running commands related to system files (usually files outside your home directory) requires root privileges. Otherwise, an exception of “permission denied” may be raised. Some commands will always require root privilege (e.g. apt install, apt remove). Please be reminded that using sudo will require sudoer’s password.
-
-Adding “sudo” in front of a command will give root privileges to the user executing the command.
-Example:
-
-`sudo apt install vim`
-
-`sudo nano /etc/fstab`
-
-`sudo su`
-
-`sudo rm -rf /lib/TestFolder`
-
-Tip: if you forgot to add in sudo in your previous command, you can quickly add it in by using command “sudo !!”
-apt install vim
-
-`sudo !!`
-
-Exceptions:
-You cannot sudo cd into a locked directory, because it does not make sense theoretically.
-Example:
-
-`sudo cd /root`
-
-`sudo cd /boot/efi`
-
-You will have to login to root user to access those directories.
-
-`sudo su` or `su`
-
-`cd /root`
-
-`cd /boot/efi`
 
 ### nano/vim
 Nano and Vim are CLI-based text editors with their pros and cons. Nano is very user-friendly, commands with descriptions are stated on the bottom. Vim is not beginner-friendly on the other hand, but it is more efficient when you know the hotkeys. For beginners, nano is highly recommended while vim will most likely only going to cause you trouble.
