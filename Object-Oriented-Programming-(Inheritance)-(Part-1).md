@@ -31,3 +31,7 @@ Think for a moment. Do you think this works?
 When we inherit from a class, we can think of it in terms of a is-a relationship. A gaming phone **is a** phone, so we should be able to call from it. 
 
 This is indeed the case, and this code compiles. We can see that a subclass can also use methods declared in the superclass.
+
+**Notes**:
+
+Note that in most programming languages, static methods are not part of any object and thus cannot be inherited.
