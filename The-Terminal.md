@@ -209,7 +209,7 @@ You will have to login to root user to access those directories.
 ### nano/vim
 Nano and Vim are CLI-based text editors with their pros and cons. Nano is very user-friendly, commands with descriptions are stated on the bottom. Vim is not beginner-friendly on the other hand, but it is more efficient when you know the hotkeys. For beginners, nano is highly recommended while vim will most likely only going to cause you trouble.
 
-Nano and Vim can be used to open any file.
+Nano and Vim can be used to open any file as the form of text.
 
 `nano apple.txt`
 
