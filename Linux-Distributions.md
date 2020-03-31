@@ -1,4 +1,4 @@
-When you first come to linux, there isn't a single thing called "Linux" to download and use. As mentioned in the introduction, it is just a kernel. This takes us to the large variety of linux distributions. A linux distro contains a lot of components, such as the kernel itself, as well as a package manager, and a collection of software. 
+When you first come to Linux, there isn't a single thing called "Linux" to download and use. As mentioned in the introduction, it is just a kernel. This takes us to the large variety of Linux distributions. A Linux distribution, or a 'distro' contains a lot of components, such as the kernel itself, as well as a package manager, which manages software for you, and a collection of in-built utilities. 
 
 
 ## Popular Distros
@@ -43,7 +43,7 @@ When you first come to linux, there isn't a single thing called "Linux" to downl
 
 
 ## Installation hardness tier list(S as the easiest, F as the hardest)
-### Tier S
+### Tier S (These often come with an installer)
 * Ubuntu
 * Fedora
 * Linux Mint
