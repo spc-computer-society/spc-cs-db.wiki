@@ -57,8 +57,8 @@ wget --- grabs and downloads a file from the given url
 curl --- another tool for retrieving files and information from the given url  
 dkpg --- unpacks and installs a .deb file(Debian/Ubuntu based distros only)  
 clear --- clears your terminal interface  
-chmod --- grants permission  
-chown --- grants ownership  
+chmod --- grants permission of a file  
+chown --- grants ownership of a file  
 chroot --- Accesses a mounted linux filesystem externally (e.g. from a live system)  
 tar --- uncompress a tarball file  
 unzip --- uncompress a zip file  
