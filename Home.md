@@ -1,6 +1,8 @@
 Welcome to St. Paul's College's Computer Society knowledge base!
 
-Here,Computer Society has collected some useful information about several topics related to tech.
+Here, Computer Society has collected some useful information about several topics related to tech.
+
+Also, we tend to use terms as user/beginner-friendly as possible. Therefore, for users who want to learn, feel free to check out our pages!
 
 Feel free to contribute.
 
