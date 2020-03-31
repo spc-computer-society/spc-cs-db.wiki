@@ -4,7 +4,7 @@ Here, Computer Society has collected some useful information about several topic
 
 Also, we tend to use terms as user/beginner-friendly as possible. Therefore, for users who want to learn, feel free to check out our pages!
 
-Feel free to contribute.
+You are also free contribute. Please contact us if you are willing to.
 
 Founders: Bots-Inc#comp-soc-db
 
