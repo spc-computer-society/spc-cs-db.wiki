@@ -114,7 +114,8 @@ Outputting the manual of command “dd”
 
 `man dd`
 
-`Example output`
+Example output
+
 `DD(1)                              User Commands                             DD(1)`
 
 `NAME`
