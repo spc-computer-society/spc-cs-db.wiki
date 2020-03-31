@@ -6,7 +6,8 @@ Sometimes, it may not make sense to have a block of code in the superclass. Take
 public class Shape{
   public void draw(){
   }
-}```
+}
+```
 There is no possible reasonable code to handle a call to new Shape().draw(), as we don't know what the shape the subclass is going to be!
 To solve this, the ```abstract``` keyword is introduced. It marks a method as abstract and needs to be overriden by subclasses. To prevent people from making ```Shape```s that have no actual draw method, the class can be marked abstract as well.
 So, we have the following:
@@ -26,4 +27,4 @@ Circle extends Shape, and Circle objects can be drawn.
 
 You may ask, what is the use of this? It merely adds some more complexity...
 
-If you have this question, read [this]((https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Polymorphism)).
+If you have this question, read [this](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Polymorphism).
