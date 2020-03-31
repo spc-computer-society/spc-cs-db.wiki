@@ -1,4 +1,4 @@
-# 5. Inheritance (Part 4)
+# 6. Inheritance (Part 4)
 
 If you have not, please read [the previous part](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Inheritance)-(Part-3)) first.
 
