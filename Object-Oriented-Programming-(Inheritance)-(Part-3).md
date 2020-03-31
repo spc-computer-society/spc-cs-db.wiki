@@ -27,4 +27,4 @@ Circle extends Shape, and Circle objects can be drawn.
 
 You may ask, what is the use of this? It merely adds some more complexity...
 
-If you have this question, read [this](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Polymorphism).
+If you have this question, read [this](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Polymorphism)).
