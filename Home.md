@@ -11,4 +11,4 @@ Founders: Bots-Inc#comp-soc-db
 
 [GNU/Linux](https://github.com/spc-comp-soc/spc-cs-db/wiki/GNU-Linux-MENU)
 
-[Calculator prgrammes](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calculator-Program-MENU)
+[Calculator programmes](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calculator-Program-MENU)
