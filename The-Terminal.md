@@ -4,7 +4,7 @@ If you ask any of the linux users what they think are the best part of linux, mo
 At first glance, the CLI might seem horrendous and old-fashioned. However, when you start to work around the linux terminal, you will slowly accept it, or even love it after a period of use. Below, we will guide you to the most useful commands of the linux terminal.
 
 # List of useful commands
-cd --- change directory
+cd --- change directory  
 ls --- list, sometimes used with ls -al to show all hidden files in the form of a detailed list
 pwd --- present working directory, shows the path of your present directory
 whoami --- shows the current logged user
