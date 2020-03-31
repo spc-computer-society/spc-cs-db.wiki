@@ -21,4 +21,4 @@ public class Factory{
 ```
 We can see that no ```Factory``` objects are made, but we can still get an ID. nextID() is a static method.
 
-However, do note that static methods do not have a reference to an object because it is not a part of any object. Remember not to overuse static methods, as a large amount of them indicates you are not doing things the correct way.
+However, do note that static methods do not have a reference to an object because it is not a part of any object. Remember not to overuse static methods, as a large amount of them indicates you are not doing things the ~correct~ Object-oriented way.
