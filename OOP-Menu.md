@@ -1,11 +1,11 @@
-### Menu
+## Menu
 [Introduction ](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Introduction))
 
 [Classes](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Classes))
 
 [Static methods](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Static-methods))
 
-Inheritance:
+### Inheritance:
 
 [Part 1](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Inheritance)-(Part-1))
 
