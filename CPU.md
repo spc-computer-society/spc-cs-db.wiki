@@ -2,6 +2,9 @@
 ### How It Works
 
 ### Major Manufacturers
+Intel:  
+
+AMD:  
 
 ### Measurement
 
