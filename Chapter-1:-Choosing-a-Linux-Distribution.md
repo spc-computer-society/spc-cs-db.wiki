@@ -2,7 +2,7 @@
 ### Chapter 1: Choosing a Linux Distribution
 As mentioned in [Introduction to Linux], Linux is indeed a world of choice. There are simply a whole ton of linux distros out there. As a beginner, which one do you choose? The overloading amount of choices is one the reasons the made newbies fear. In this series, we are going to go through all the essentials from choosing a suitable linux distro to fully utilizing the functions and applications for daily use.
 
-In the following, I will talk about how to choose your first distro according to your needs and your ideologies. Also, user-friendliness is also very important to ensure you will have a smooth experience. According to [Linux distributions], distros with installation hardness rated at tier S are highly recommended, as they are the easiest to use for beginners. Therefore, I will stick to those distros for my following recommendation.
+In the following, we will talk about how to choose your first distro according to your needs and your ideologies. Also, user-friendliness is also very important to ensure you will have a smooth experience. According to [Linux distributions], distros with installation hardness rated at tier S are highly recommended, as they are the easiest to use for beginners. Therefore, we will stick to those distros for my following recommendation.
 
 ### Criteria:
 * Installation hardness
