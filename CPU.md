@@ -1,4 +1,4 @@
 # CPU (Central Processing Unit)
-###How It Works
+### How It Works
 
-###Major Manufacturers
+### Major Manufacturers
