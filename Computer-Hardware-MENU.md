@@ -1,6 +1,6 @@
 Components of a typical computer
 
-CPU
+(CPU)[https://github.com/spc-comp-soc/spc-cs-db/wiki/CPU)
 
 GPU
 
