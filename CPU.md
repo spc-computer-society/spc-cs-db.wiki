@@ -3,6 +3,6 @@
 
 ### Major Manufacturers
 
-## Measurement
+### Measurement
 
-## Prices
+### Prices
