@@ -29,7 +29,6 @@ When you first come to Linux, there isn't a single thing called "Linux" to downl
 ### Arch Linux based
 * Arch Linux
 * Manjaro
-* Antergos
 * Arco Linux
 * Black Arch
 
@@ -66,7 +65,6 @@ When you first come to Linux, there isn't a single thing called "Linux" to downl
 
 ### Tier B
 * Parrot Security OS
-* Antergos
 * Raspbian
 
 ### Tier C
