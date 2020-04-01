@@ -6,3 +6,4 @@
 [Using the Terminal](https://github.com/spc-comp-soc/spc-cs-db/wiki/The-Terminal)
 
 ### The Ultimate Linux guide for Beginners
+[Chapter 1: Choosing a Linux Distribution](https://github.com/spc-comp-soc/spc-cs-db/wiki/Chapter-1:-Choosing-a-Linux-Distribution)
