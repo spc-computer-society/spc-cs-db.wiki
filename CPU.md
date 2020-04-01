@@ -2,3 +2,7 @@
 ### How It Works
 
 ### Major Manufacturers
+
+## Measurement
+
+## Prices
