@@ -1,6 +1,6 @@
-#Overview
+# Overview
 
-Program mode is in mode 6. 
+Program mode is mode 6. 
 
 Once you entered, there are 3 options: edit(edit or make a new program) run(execute the program) and del(delete the program)
 
