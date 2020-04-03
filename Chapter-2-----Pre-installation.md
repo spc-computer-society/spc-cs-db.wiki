@@ -31,18 +31,18 @@ Rufus:
 
 ![](https://i.imgur.com/EMpTXEJ.png)
 
-Choose your usb drive in the first box.
-Choose your iso file downloaded earlier in the second box
-The correct partition scheme should be automatically detected and selected. If you are unsure, you can always check it using Disk Management. (To learn more about partitioning schemes, see part 3)
-Leave everything else to default.
-Choosing ISO flashing is recommended. However, some iso files may not support it.(e.g. Kali Linux, Manjaro). Go for DD flashing if you are unsure.
+* Choose your usb drive in the first box.
+* Choose your iso file downloaded earlier in the second box
+* The correct partition scheme should be automatically detected and selected. If you are unsure, you can always * check it using Disk Management. (To learn more about partitioning schemes, see part 3)
+* Leave everything else to default.
+* Choosing ISO flashing is recommended. However, some iso files may not support it.(e.g. Kali Linux, Manjaro). Go * for DD flashing if you are unsure.
 
 Etcher:
 
 ![](https://i.imgur.com/Nu9rRaU.png)
 
-Choose the iso file downloaded earlier as your image file on the left.
-Choose your usb drive as your destination drive in the middle.
-Click flash when you are ready.
+* Choose the iso file downloaded earlier as your image file on the left.
+* Choose your usb drive as your destination drive in the middle.
+* Click flash when you are ready.
 
 In the following chapter, we will start the installation process. This includes booting, partitioning and installing.
