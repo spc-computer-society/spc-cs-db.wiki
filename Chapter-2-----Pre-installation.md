@@ -33,7 +33,7 @@ Rufus:
 
 * Choose your usb drive in the first box.
 * Choose your iso file downloaded earlier in the second box
-* The correct partition scheme should be automatically detected and selected. If you are unsure, you can always * check it using Disk Management. (To learn more about partitioning schemes, see part 3)
+* The correct partition scheme should be automatically detected and selected. If you are unsure, you can always check it using Disk Management. (To learn more about partitioning schemes, see part 3)
 * Leave everything else to default.
 * Choosing ISO flashing is recommended. However, some iso files may not support it.(e.g. Kali Linux, Manjaro). Go * for DD flashing if you are unsure.
 
