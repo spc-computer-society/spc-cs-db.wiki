@@ -47,3 +47,4 @@ Click flash when you are ready.
 
 In the following chapter, we will start the installation process. This includes booting, partitioning and installing.
 
+![](https://imgur.com/6XTFmq9)
