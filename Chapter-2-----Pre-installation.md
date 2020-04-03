@@ -9,12 +9,12 @@ After your choice of the best linux distro for your needs, you have come to the 
 ### Download
 In order to have a linux system installed, you will need a compressed iso image file. Thanks to the open-source nature of Linux distros, they are totally free to download, use and modify. Go to the official website, download the iso file. If you find different versions, find the best version for yourself. If you have trouble choosing the correct desktop environment, you can take a look at [Desktop Environments].
 
-Linux Mint: https://www.linuxmint.com/download.php
-Manjaro: https://manjaro.org/download/
-Ubuntu: https://ubuntu.com/download
-Zorin OS: https://zorinos.com/download/
-Elementary OS: https://elementary.io/zh_TW/
-Pop!_OS: https://system76.com/pop
+Linux Mint: https://www.linuxmint.com/download.php  
+Manjaro: https://manjaro.org/download/  
+Ubuntu: https://ubuntu.com/download  
+Zorin OS: https://zorinos.com/download/  
+Elementary OS: https://elementary.io/zh_TW/  
+Pop!_OS: https://system76.com/pop  
 
 ### Verify Your Image (Optional, since you should be downloading them from the official website)
 
