@@ -39,7 +39,7 @@ Choosing ISO flashing is recommended. However, some iso files may not support it
 
 Etcher:
 
-![](https://i.imgur.com/Nu9rRaU)
+![](https://i.imgur.com/Nu9rRaU.png)
 
 Choose the iso file downloaded earlier as your image file on the left.
 Choose your usb drive as your destination drive in the middle.
