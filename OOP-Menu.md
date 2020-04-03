@@ -17,4 +17,4 @@
 
 [Part 5](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Inheritance)-(Part-5))
 
-Encapsulation(https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Encapsulation))
+[Encapsulation](https://github.com/spc-comp-soc/spc-cs-db/wiki/Object-Oriented-Programming-(Encapsulation))
