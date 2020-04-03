@@ -28,7 +28,9 @@ For MacOS users, there isn’t much choice. Belena Etcher is recommended, as it 
 For your information, we will also mention tools for Linux. Universally, Belena Etcher is recommended. Besides, a lot of users also prefer the CLI tool -- DD. DD is extremely powerful, yet it could be very dangerous if you are not careful enough. For Debian/Ubuntu based users, MKUSB is also a great tool, since it provides a lot of useful options including unique ones like creating live persistent usb drives for Debian/Ubuntu distros. The default pre-installed tool in Ubuntu is also usable as well, though it might not be the best.
 
 Rufus:
+
 ![](https://imgur.com/EMpTXEJ)
+
 Choose your usb drive in the first box.
 Choose your iso file downloaded earlier in the second box
 The correct partition scheme should be automatically detected and selected. If you are unsure, you can always check it using Disk Management. (To learn more about partitioning schemes, see part 3)
@@ -36,7 +38,9 @@ Leave everything else to default.
 Choosing ISO flashing is recommended. However, some iso files may not support it.(e.g. Kali Linux, Manjaro). Go for DD flashing if you are unsure.
 
 Etcher:
+
 ![](https://imgur.com/Nu9rRaU)
+
 Choose the iso file downloaded earlier as your image file on the left.
 Choose your usb drive as your destination drive in the middle.
 Click flash when you are ready.
