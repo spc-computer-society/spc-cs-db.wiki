@@ -46,3 +46,5 @@ Choose your usb drive as your destination drive in the middle.
 Click flash when you are ready.
 
 In the following chapter, we will start the installation process. This includes booting, partitioning and installing.
+
+[img]https://i.imgur.com/6XTFmq9.png[/img]
