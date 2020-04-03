@@ -29,7 +29,7 @@ For your information, we will also mention tools for Linux. Universally, Belena 
 
 Rufus:
 
-![](https://i.imgur.com/EMpTXEJ)
+![](https://i.imgur.com/EMpTXEJ.png)
 
 Choose your usb drive in the first box.
 Choose your iso file downloaded earlier in the second box
