@@ -29,7 +29,7 @@ For your information, we will also mention tools for Linux. Universally, Belena 
 
 Rufus:
 
-![](https://imgur.com/EMpTXEJ)
+![](https://i.imgur.com/EMpTXEJ)
 
 Choose your usb drive in the first box.
 Choose your iso file downloaded earlier in the second box
@@ -39,12 +39,10 @@ Choosing ISO flashing is recommended. However, some iso files may not support it
 
 Etcher:
 
-![](https://imgur.com/Nu9rRaU)
+![](https://i.imgur.com/Nu9rRaU)
 
 Choose the iso file downloaded earlier as your image file on the left.
 Choose your usb drive as your destination drive in the middle.
 Click flash when you are ready.
 
 In the following chapter, we will start the installation process. This includes booting, partitioning and installing.
-
-![](https://i.imgur.com/6XTFmq9)
