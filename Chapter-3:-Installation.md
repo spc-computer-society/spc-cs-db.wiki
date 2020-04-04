@@ -22,4 +22,4 @@ In order to install the linux distro into your internal storage, you will first 
 6. Exit BIOS menu. Reboot and this time, hold the BOOT options key, and select your bootable usb drive. If your PC does not have the BOOT options menu, you may want to boot into BIOS Menu again. Change the Boot order for the flashed usb drive on the top over Windows Boot Manager. For Macs, hold down the ALT/OPTIONS key to boot into the Boot selection menu, and select “EFI BOOT” with the yellow logo.
 7. You should then see the boot screen of your chosen distribution. A screen such as the one below can be seen.
    ![](https://i.imgur.com/VHlV4XW.png)
-   Simply press enter with the first option selected to boot into the live system.
+   Simply press enter with the default option selected to boot into the live system.
