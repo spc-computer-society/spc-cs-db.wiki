@@ -7,3 +7,5 @@
 
 ### The Ultimate Linux guide for Beginners
 [Chapter 1: Choosing a Linux Distribution](https://github.com/spc-comp-soc/spc-cs-db/wiki/Chapter-1:-Choosing-a-Linux-Distribution)
+
+[Chapter 2:Pre-Installation](https://github.com/spc-comp-soc/spc-cs-db/wiki/Chapter-2-----Preinstallation)
