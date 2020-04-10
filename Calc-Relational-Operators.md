@@ -18,6 +18,8 @@ Exercise: what does
 
 returns?
 
+<details><summary>CLICK ME</summary>
+<p>
 Ans: 1
 
 
