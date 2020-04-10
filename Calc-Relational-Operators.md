@@ -20,7 +20,7 @@ returns?
 
 <details><summary>ANS</summary>
 <p>
-Ans: 1
+1
 </p>
 </details>
 
