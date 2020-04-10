@@ -7,9 +7,9 @@ this page serves to provide calculator program written by ourselves, we are stri
 
 `Information`
 
-[read this before prog](https://github.com/spc-comp-soc/spc-cs-db/wiki/Notes-on-Calculator-Program-(Please-read-before-use))
+[Read this before prog](https://github.com/spc-comp-soc/spc-cs-db/wiki/Notes-on-Calculator-Program-(Please-read-before-use))
 
-[do you know?](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calculator-Fun-Facts)
+[Do you know?](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calculator-Fun-Facts)
 
 [Guide to calculator programming](https://github.com/spc-comp-soc/spc-cs-db/wiki/Guide-to-calculator-programing)
 
