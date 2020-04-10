@@ -21,4 +21,7 @@ this page serves to provide calculator program written by ourselves, we are stri
 
 [Trapezodial Rule 79 bytes ](https://github.com/spc-comp-soc/spc-cs-db/wiki/%23001-Trapezodial-Rule-for-fx-3650-P-II-and-fx-50FH-II)
 
+`Just for fun`
+
+[Random 24 bytes](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calc-random-24-byte)
 
