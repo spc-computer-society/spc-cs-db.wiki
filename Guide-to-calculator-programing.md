@@ -11,9 +11,9 @@ program is the best for the question. It is good if you can write a program on y
 
 [Basics](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calc-basics)
 
-[Relational operator]()
+[Relational operator](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calc-Relational-Operators)
 
-[Control Structure Commands]()
+[Control Structure Commands](https://github.com/spc-comp-soc/spc-cs-db/wiki/)
 
 
 ***
