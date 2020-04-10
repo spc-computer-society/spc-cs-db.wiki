@@ -7,8 +7,10 @@ Calculator program is important in doing MC and checking your answer in long que
 Through learning the code, you can understand the program that you are using, making you easier to remember and know which 
 program is the best for the question. It is good if you can write a program on your own, as in this process, you can have more understanding to the Math concept learnt and the simplest way to calculate the answer. (help, idk how to write intro. goodest english)
 
-[Beginning]()
+[Beginning](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calc-Beginning)
 
-[Basics]()
+[Basics](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calc-basics)
+
+[Relational operator]()
 
 [Control Structure Commands]()
