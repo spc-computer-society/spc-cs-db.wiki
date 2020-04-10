@@ -14,7 +14,7 @@ Example: 87=59
 
 Explanation: check if 87 is equals to 59, return 0 as the statements is false. (who knows if that true or false ? 🤪) 
 
-Exercise: What does 
+### Exercise 1: What does 
 
 1→A:1→B:3→C:1=A=B≠C≥A
 
@@ -27,7 +27,7 @@ returns?
 </details>
 
 
-Exercise 2 : What does
+### Exercise 2 : What does
 
 1=1+3=1
 
@@ -41,7 +41,7 @@ It's actually 1=4=1
 </p>
 </details>
 
-Exercise 3 : What does
+### Exercise 3 : What does
 
 (1=1)+(3=1)
 
