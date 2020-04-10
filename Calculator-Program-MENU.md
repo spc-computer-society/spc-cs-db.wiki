@@ -15,7 +15,7 @@ this page serves to provide calculator program written by ourselves, we are stri
 
 `Core`
 
-[coming soon]()
+[Quadratic equation with delta and vertex](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calc-QuadEqt-with-delta-and-vertex)
 
 `M1`
 
