@@ -56,3 +56,9 @@ execute 1=1 and 3=1 first then add the return value. i.e. 1+0=1
 </p>
 </details>
 
+***
+[Back to： Calculator Program MENU](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calculator-Program-MENU)
+
+[Next: Control Structure Commands](https://github.com/spc-comp-soc/spc-cs-db/wiki/Control-Structure-Commands)
+
+[Home](https://github.com/spc-comp-soc/spc-cs-db/wiki)
