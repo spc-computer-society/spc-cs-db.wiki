@@ -17,3 +17,8 @@ You can choose COMP, CMPLX, BASE, SD or REG as your run mode.
 Once you entered editing the program, press `Prog` or `shift``3` to type your commands. 
 
 
+[Back to： Calculator Program MENU](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calculator-Program-MENU)
+
+[Next: Basics](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calc-basics)
+
+[home](https://github.com/spc-comp-soc/spc-cs-db/wiki)
