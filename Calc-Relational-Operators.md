@@ -18,9 +18,10 @@ Exercise: what does
 
 returns?
 
-<details><summary>CLICK ME</summary>
+<details><summary>ANS</summary>
 <p>
 Ans: 1
+hello
 
 
 
