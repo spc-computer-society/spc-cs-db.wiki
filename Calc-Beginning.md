@@ -21,4 +21,4 @@ Once you entered editing the program, press `Prog` or `shift``3` to type your co
 
 [Next: Basics](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calc-basics)
 
-[home](https://github.com/spc-comp-soc/spc-cs-db/wiki)
+[Home](https://github.com/spc-comp-soc/spc-cs-db/wiki)
