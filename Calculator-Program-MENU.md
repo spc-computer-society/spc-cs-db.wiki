@@ -11,6 +11,8 @@ this page serves to provide calculator program written by ourselves, we are stri
 
 [do you know?](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calculator-Fun-Facts)
 
+[Guide to calculator programming] (https://github.com/spc-comp-soc/spc-cs-db/wiki/Guide-to-calculator-programing)
+
 `Core`
 
 [coming soon]()
