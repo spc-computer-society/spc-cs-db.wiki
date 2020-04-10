@@ -39,3 +39,10 @@ Example: ?→B◢B<sup>2</sup>◢
 Explanation: display the input of B. And then display the square of B.
 
 If user input 3. 3 is displayed then 9 is displayed.
+
+***
+[Back to： Calculator Program MENU](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calculator-Program-MENU)
+
+[Next: Relational Operators](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calc-Relational-Operators)
+
+[Home](https://github.com/spc-comp-soc/spc-cs-db/wiki)
