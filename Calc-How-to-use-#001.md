@@ -22,5 +22,5 @@ Using trapezoidal rule with 3 sub-intervals to find an approximate value of ∫<
 
 _DSE M1 tip: to get the step mark, you only have to write (1/2)[(b-a)/sub-intervals][f(a)+f()+...+fa(b)] and no need to draw a table with f(X)._
 
-_So height is outputted for you 😉_
+_So height is outputted for you_😉
 
