@@ -13,7 +13,7 @@ program is the best for the question. It is good if you can write a program on y
 
 [Relational operator](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calc-Relational-Operators)
 
-[Control Structure Commands](https://github.com/spc-comp-soc/spc-cs-db/wiki/)
+[Control Structure Commands](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calc-Control-Structure-Commands)
 
 
 ***
