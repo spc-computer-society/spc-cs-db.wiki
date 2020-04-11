@@ -1,6 +1,6 @@
 # Relational Operators
 
-Relational operators is a programming language construct or operator that tests or defines some kind of relation between two entities. i.e. Check 2 expressions if the statement is true or false and output the result.
+Relational operators is a programming language construct or operator that tests or defines some kind of relation between two entities. i.e. Check 2 expressions if the statement is true or false and return the result.
 
 Note: there are no true and false in Calculator. If the statement is true, **1** is returned. If the statement is false, **0** is returned.
 
