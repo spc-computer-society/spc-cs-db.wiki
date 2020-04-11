@@ -23,6 +23,7 @@ returns?
 <details><summary>ANS</summary>
 <p>
 1
+Left to right one by one
 </p>
 </details>
 
