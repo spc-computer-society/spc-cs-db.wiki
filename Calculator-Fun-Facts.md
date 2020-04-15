@@ -22,6 +22,6 @@ Reset to `Norm` mode
 
 Norm 1 is in the range of 10<sup>-2</sup>>|X|, |X|≥10 <sup>10</sup> 
 
-Norm 2 is in the range of 10<sup>-9</sup>>|X|, |X|≥10<sup>10</sup>.)
+Norm 2 is in the range of 10<sup>-9</sup>>|X|, |X|≥10<sup>10</sup>. )
 </p>
 </details>
