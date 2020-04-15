@@ -4,7 +4,7 @@ Note: it only changes the display of number, but not changing the number itself.
 
 e.g. Fix 0 100÷7 is 14 but when it changes to fraction, it is still 100┘7.
 
-[How to assign the round down number to the variable?](https://github.com/spc-computer-society/spc-cs-db/wiki/Ran#-and-Rnd)
+See also: [How to assign the round down number to the variable?](https://github.com/spc-computer-society/spc-cs-db/wiki/Ran#-and-Rnd)
 
 ## How to set to `Fix` mode and how to reset to `Norm`
 
