@@ -6,13 +6,13 @@ e.g. Fix 0 100÷7 is 14 but when it changes to fraction, it is still 100┘7.
 
 ## How to set to `Fix` mode and how to reset to `Norm`
 
-Set to `Fix` mode
+### Set to `Fix` mode
 
 1. shift `mode` → 1
 
 2. choose how many decimal places you want to round down. If 0 then it round downs to the nearest integer.
 
-Reset to `Norm` mode
+### Reset to `Norm` mode
 
 1. shift `mode` → 1
 
