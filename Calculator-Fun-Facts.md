@@ -8,4 +8,4 @@
 
 * `Sci` set-up is for scientific notation. [more about `Sci`](https://github.com/spc-computer-society/spc-cs-db/wiki/calc-more-about-Sci)
 
-*Pol( `shift` `+`and Rec( `shift` `-` is for coordinate conversion. [coordinate conversion](https://github.com/spc-computer-society/spc-cs-db/wiki/coordinate-conversion)
+* Pol( `shift` `+`and Rec( `shift` `-` is for coordinate conversion. [coordinate conversion](https://github.com/spc-computer-society/spc-cs-db/wiki/coordinate-conversion)
