@@ -4,7 +4,7 @@
 
 * You can only run `Prog` and `FMLA` in `mode 1` only.
 
-* `Fix` set-up is round down to the n decimal places, while n is the number you chose. 
+* `Fix` set-up is **round down** to the n decimal places, while n is the number you chose. [more about `Fix`]()
 
 (Note: it only changes the display of number, but not changing the number itself. 
 
