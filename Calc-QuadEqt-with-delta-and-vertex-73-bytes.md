@@ -18,7 +18,7 @@ Must input in the form of **Ax<sup>2</sup>+Bx+C**
 <details><summary>Examples</summary>
 <p>
 
-<pre> ### 1. find the root and the coordinate of vertex of 6x<sup>2</sup> + 11x - 35 = 0.
+<pre> **1. find the root and the coordinate of vertex of 6x<sup>2</sup> + 11x - 35 = 0.**
 
 Input 6 `exe` 
 
@@ -52,7 +52,7 @@ Answer: root is X = 5┘3 OR X = -7┘2, Vertex(-33, -2883┘2)
 
 </pre>
 
-<pre> ### 2. 4x<sup>2</sup> - 7x + 12 = 0.
+<pre> **2. 4x<sup>2</sup> - 7x + 12 = 0.**
 
 Input 4 `exe` 
 
