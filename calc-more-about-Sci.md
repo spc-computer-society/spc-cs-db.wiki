@@ -24,7 +24,7 @@ use scientific notation to represent 4π x 10<sup>-7</sup> (correct to 3 s.f.)
 
 1. shift `mode` → 1
 
-2.choose 1 or 2. (that don't really matters. 
+2.choose 1 or 2. (Norm 2 is recommended
 
 Norm 1 is in the range of 10<sup>-2</sup>>|X|, |X|≥10 <sup>10</sup> 
 
