@@ -13,4 +13,10 @@ Note: X+Y is the sum of root and XY is the product of root
 
 (Recommended in fx-3650 P II as it do not have FMLA 01)
 
+<details><summary>Examples</summary>
+<p>
+find the root of 
+</p>
+</details>
+
 
