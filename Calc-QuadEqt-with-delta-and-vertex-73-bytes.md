@@ -17,19 +17,37 @@ Must input in the form of **Ax<sup>2</sup>+Bx+C**
 
 <details><summary>Examples</summary>
 <p>
+
 find the root and the coordinate of vertex of 6x<sup>2</sup> + 11x - 35 = 0.
+
 Input 6 `exe` 
+
 11 `exe` 
+
 -35 `exe`
+
 output first root (1.666666667) press a<sup>b/c</sup> to convert to fraction (5┘3)
+
 `exe`
+
 output second root (-3.5) press a<sup>b/c</sup> to convert to fraction (-7┘2)
+
 `exe`
+
 output delta (961)
+
 `exe`
+
 output X-coordinate of vertex (-33)
+
 `exe`
+
 output Y-coordinate of vertex (-2883┘2)
+
+`exe`
+
+program ended. `AC` to exit.
+
 </p>
 </details>
 
