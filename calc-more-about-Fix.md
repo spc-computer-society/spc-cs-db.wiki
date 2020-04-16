@@ -18,7 +18,7 @@ See also: [How to assign the round down number to the variable?](https://github.
 
 1. shift `mode` → 1
 
-2.choose 1 or 2. (that don't really matters. 
+2.choose 1 or 2. (Norm 2 is recommended
 
 Norm 1 is in the range of 10<sup>-2</sup>>|X|, |X|≥10 <sup>10</sup> 
 
