@@ -9,7 +9,7 @@
 |Else (-B+√(D))÷2A→X◢(-B-√(D))÷2A→Y◢D◢IfEnd:                | _Else find root which is stored in X and Y_  | 62 |
 |-B┘2A◢-D┘4A◢                                             | _Output the x and Y -coordinate of vertex._   | 74 |
 
-Note: X+Y is the sum of root and XY is the product of root. 
+Note: X+Y is the sum of root and XY is the product of root. (if delta < 0.)
 
 Must input in the form of **Ax<sup>2</sup>+Bx+C**
 
@@ -18,7 +18,7 @@ Must input in the form of **Ax<sup>2</sup>+Bx+C**
 <details><summary>Examples</summary>
 <p>
 
-find the root and the coordinate of vertex of 6x<sup>2</sup> + 11x - 35 = 0.
+1. find the root and the coordinate of vertex of 6x<sup>2</sup> + 11x - 35 = 0.
 
 Input 6 `exe` 
 
@@ -43,6 +43,30 @@ output X-coordinate of vertex (-33)
 `exe`
 
 output Y-coordinate of vertex (-2883┘2)
+
+`exe`
+
+program ended. `AC` to exit. 
+
+Answer: root is X = 5┘3 OR X = -7┘2, Vertex(-33, -2883┘2)
+
+2. 4x<sup>2</sup> - 7x + 12 = 0.
+
+Input 4 `exe` 
+
+-7 `exe` 
+
+12 `exe`
+
+output delta (-143) as delta < 0, no roots
+
+`exe`
+
+output X-coordinate of vertex (14)
+
+`exe`
+
+output Y-coordinate of vertex (143)
 
 `exe`
 
