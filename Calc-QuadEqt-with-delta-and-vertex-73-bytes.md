@@ -6,16 +6,30 @@
 |?→A:?→B:?→C:                                               | _asking for input_                          | 12 |
 |B<sup>2</sup>-4AC→D:                                       | _find delta, D for delta._                  |  21 |
 |If D<0: Then D◢                                           | _if delta < 0 then output delta._            | 29 |
-|Else (-B+√(D))┘2A→X◢(-B-√(D))┘2A→Y◢D◢IfEnd:                | _Else find root which is stored in X and Y_  | 62 |
+|Else (-B+√(D))÷2A→X◢(-B-√(D))÷2A→Y◢D◢IfEnd:                | _Else find root which is stored in X and Y_  | 62 |
 |-B┘2A◢-D┘4A◢                                             | _Output the x and Y -coordinate of vertex._   | 74 |
 
-Note: X+Y is the sum of root and XY is the product of root
+Note: X+Y is the sum of root and XY is the product of root. 
+
+Must input in the form of **Ax<sup>2</sup>+Bx+C**
 
 (Recommended in fx-3650 P II as it do not have FMLA 01)
 
 <details><summary>Examples</summary>
 <p>
-find the root of 
+find the root and the coordinate of vertex of 6x<sup>2</sup> + 11x - 35 = 0.
+Input 6 `exe` 
+11 `exe` 
+-35 `exe`
+output first root (1.666666667) press a<sup>b/c</sup> to convert to fraction (5┘3)
+`exe`
+output second root (-3.5) press a<sup>b/c</sup> to convert to fraction (-7┘2)
+`exe`
+output delta (961)
+`exe`
+output X-coordinate of vertex (-33)
+`exe`
+output Y-coordinate of vertex (-2883┘2)
 </p>
 </details>
 
