@@ -17,9 +17,13 @@ this page serves to provide calculator program written by ourselves, we are stri
 
 [Quadratic equation with delta and vertex 74 bytes](https://github.com/spc-computer-society/spc-cs-db/wiki/Calc-QuadEqt-with-delta-and-vertex-73-bytes)
 
+[Simultaneous Linear Equations in 2 unknowns 50 bytes](https://github.com/spc-computer-society/spc-cs-db/wiki/Calc-Simultaneous-Linear-Equations-in-2-unknowns-50-bytes)
+
 `M1`
 
-[Trapezodial Rule 79 bytes ](https://github.com/spc-comp-soc/spc-cs-db/wiki/%23001-Trapezodial-Rule-for-fx-3650-P-II-and-fx-50FH-II)
+[Trapezodial Rule 79 bytes](https://github.com/spc-comp-soc/spc-cs-db/wiki/%23001-Trapezodial-Rule-for-fx-3650-P-II-and-fx-50FH-II)
+
+[Binomial Expansion 63 bytes](https://github.com/spc-computer-society/spc-cs-db/wiki/Calc-Binomial-Expansion-63-bytes-@151044)
 
 `Just for fun`
 
