@@ -78,4 +78,8 @@ program ended. `AC` to exit.
 </p>
 </details>
 
+***
+[Back to： Calculator Program MENU](https://github.com/spc-comp-soc/spc-cs-db/wiki/Calculator-Program-MENU)
+
+[Home](https://github.com/spc-comp-soc/spc-cs-db/wiki)
 
