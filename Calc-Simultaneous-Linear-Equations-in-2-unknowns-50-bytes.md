@@ -19,6 +19,7 @@ Solve
 **Change it to the following format first!!!**
 
 3x – 2y = 2 ----------- (i)
+
 7x + 3y = 43 ----------- (ii)
 
 3 `exe`
