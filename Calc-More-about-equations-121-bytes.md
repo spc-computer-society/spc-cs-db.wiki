@@ -1,6 +1,6 @@
 # Simultaneous One Linear and One Quadratic equations
 
-Have bug
+Have bug (do you know why?)
 
 ?→A:?→B:A┘B→D:?→A:A┘B→C:       // D is slope*-1 and C is constant i.e. y=Dx+C
 
