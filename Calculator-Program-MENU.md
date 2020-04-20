@@ -19,6 +19,8 @@ this page serves to provide calculator program written by ourselves, we are stri
 
 [Simultaneous Linear Equations in 2 unknowns 50 bytes](https://github.com/spc-computer-society/spc-cs-db/wiki/Calc-Simultaneous-Linear-Equations-in-2-unknowns-50-bytes)
 
+[Simultaneous One Linear and One Quadratic equations (more about equations)]()
+
 `M1`
 
 [Trapezodial Rule 79 bytes](https://github.com/spc-comp-soc/spc-cs-db/wiki/%23001-Trapezodial-Rule-for-fx-3650-P-II-and-fx-50FH-II)
