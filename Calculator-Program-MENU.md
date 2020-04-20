@@ -19,7 +19,7 @@ this page serves to provide calculator program written by ourselves, we are stri
 
 [Simultaneous Linear Equations in 2 unknowns 50 bytes](https://github.com/spc-computer-society/spc-cs-db/wiki/Calc-Simultaneous-Linear-Equations-in-2-unknowns-50-bytes)
 
-[Simultaneous One Linear and One Quadratic equations (more about equations)]()
+[Simultaneous One Linear and One Quadratic equations (more about equations) 121 bytes](https://github.com/spc-computer-society/spc-cs-db/wiki/Calc-More-about-equations-121-bytes)
 
 `M1`
 
