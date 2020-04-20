@@ -1,4 +1,4 @@
-# 
+# Simultaneous One Linear and One Quadratic equations
 
 ?→A:?→B:A┘B→D:?→A:A┘B→C:       // D is slope*-1 and C is constant i.e. y=Dx+C
 
