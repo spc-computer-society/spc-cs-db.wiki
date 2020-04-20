@@ -8,7 +8,7 @@
 
 ?→A:BC<sup>2</sup>+YC-A→B:
 
-√X<sup>2</sup>-4MB)-X:Ans÷2M→X◢C-DX→Y◢
+√(X<sup>2</sup>-4MB)-X:Ans÷2M→X◢C-DX→Y◢
 
 B┘M÷X→A◢C-DA→B
 
