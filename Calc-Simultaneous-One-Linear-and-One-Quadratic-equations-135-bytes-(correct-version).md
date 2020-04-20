@@ -1,14 +1,14 @@
 # Simultaneous One Linear and One Quadratic equations
 
-?→A:?→B:A┘B→D:?→A:A┘B→C:       // D is slope*-1 and C is constant i.e. y=Dx+C
+?→A:?→B:A┘B→D:?→A:A┘B→C:
 
-?→M:?→A:?→B:BD<sup>2</sup>-AD**M+**: //find "a" in quad eqt
+?→M:?→A:?→B:BD<sup>2</sup>-AD**M+**:
 
-?→X:?→Y:AC-2BCD+X-YD→X: //find "b" in quad eqt
+?→X:?→Y:AC-2BCD+X-YD→X:
 
-?→A:BC<sup>2</sup>+YC-A→B:  //find "C" in quad eqt
+?→A:BC<sup>2</sup>+YC-A→B:
 
-If M: Then √(X<sup>2</sup>-4MB)-X:Ans÷2M→X◢C-DX→Y◢ //first pair of ans
+If M: Then √(X<sup>2</sup>-4MB)-X:Ans÷2M→X◢C-DX→Y◢
 
 B┘M÷X→A◢
 
