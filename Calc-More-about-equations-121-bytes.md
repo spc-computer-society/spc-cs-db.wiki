@@ -9,6 +9,8 @@ Can't solve when there is only one pair of answer.
 Not recommended to use ❗ 
 
 here is the version that can solve all cases [Simultaneous One Linear and One Quadratic equations (more about equations) 135 bytes](https://github.com/spc-computer-society/spc-cs-db/wiki/Calc-Simultaneous-One-Linear-and-One-Quadratic-equations-135-bytes-(correct-version))
+
+Scroll down to find out what mistakes I made.
 ***
 
 
