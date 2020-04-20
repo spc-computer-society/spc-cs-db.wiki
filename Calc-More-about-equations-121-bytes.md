@@ -1,5 +1,7 @@
 # Simultaneous One Linear and One Quadratic equations
 
+Have bug
+
 ?→A:?→B:A┘B→D:?→A:A┘B→C:       // D is slope*-1 and C is constant i.e. y=Dx+C
 
 ?→M:?→A:?→B:BD<sup>2</sup>-AD**M+**: //find "a" in quad eqt
