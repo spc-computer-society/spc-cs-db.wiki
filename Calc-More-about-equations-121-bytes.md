@@ -12,7 +12,7 @@
 
 B┘M÷X→A◢C-DA→B //second pair of ans using product of roots
 
-Very very difficult. this be like: write a program to solve Simultaneous One Linear and One Quadratic equations using 7 variables but there is 9 input...
+Very very difficult. this be like: write a program to solve Simultaneous One Linear and One Quadratic equations using 7 variables but there is 9 input and you have to save a lot of numbers
 
 Note: this can only solve Simultaneous One Linear and One Quadratic equations only, it can't solve Simultaneous Linear Equations in 2 unknowns.
 
