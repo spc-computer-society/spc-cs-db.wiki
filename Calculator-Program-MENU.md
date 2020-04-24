@@ -23,6 +23,8 @@ this page serves to provide calculator program written by ourselves, we are stri
 
 [Simultaneous One Linear and One Quadratic equations (more about equations) 121 bytes have some bug](https://github.com/spc-computer-society/spc-cs-db/wiki/Calc-More-about-equations-121-bytes)
 
+[Equation of Straight Line (Pt. slope/ 2 Pt. Form)41 bytes](https://github.com/spc-computer-society/spc-cs-db/wiki/Calc-Equation-of-Straight-Line-(Pt.-Slope--2-Pt.-Form)-41-bytes)
+
 `M1`
 
 [Trapezodial Rule 79 bytes](https://github.com/spc-comp-soc/spc-cs-db/wiki/%23001-Trapezodial-Rule-for-fx-3650-P-II-and-fx-50FH-II)
