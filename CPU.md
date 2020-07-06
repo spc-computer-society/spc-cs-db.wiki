@@ -16,6 +16,7 @@ A CPU can be generally measured in the following aspects:
 * Thread count (logical cores) --- SMT/HT
 * TDP
 * IPC
+
 In terms of gaming performance, clock speed is very important. Since at the time being games are designated to only use a limited amount of cores, they are not able to fully utilize a large amount of cores/threads. 
 In terms of productivity, to a large extent, the higher amount of cores/threads, the greater ability the CPU can multitask and speed up processes(e.g. rendering, exporting videos, streaming + opening a lot of browser tabs + discord + VM etc. at the same time). However, some particular software still values single core performance than multi core performance(e.g.Photoshop).
 
