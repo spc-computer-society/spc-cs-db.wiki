@@ -29,6 +29,8 @@ this page serves to provide calculator program written by ourselves, we are stri
 
 [Trapezodial Rule 79 bytes](https://github.com/spc-comp-soc/spc-cs-db/wiki/%23001-Trapezodial-Rule-for-fx-3650-P-II-and-fx-50FH-II)
 
+[Binomial Expansion 55 bytes](https://github.com/spc-computer-society/spc-cs-db/wiki/Calc-Binomial-Expansion-55bytes-@XDGUY)
+
 [Binomial Expansion 63 bytes](https://github.com/spc-computer-society/spc-cs-db/wiki/Calc-Binomial-Expansion-63-bytes-@151044)
 
 `Just for fun`
