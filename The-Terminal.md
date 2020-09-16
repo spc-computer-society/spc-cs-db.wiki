@@ -73,7 +73,7 @@ At first glance, the CLI might seem horrendous and old-fashioned. However, when 
 
 # Detailed Explanation of some Commands
 ### sudo
-The sudo command stands for “superuser do”. Since some system files need root privileges to access, running commands related to system files (usually files outside your home directory) requires root privileges. Otherwise, an exception of “permission denied” may be raised. Some commands will always require root privilege (e.g. apt install, apt remove). Please be reminded that using sudo will require sudoer’s password.
+The sudo command stands for “superuser do”. Since some system files need root privileges to access, running commands related to system files (usually files outside your home directory) requires root privileges. Otherwise, an exception of “permission denied” may be raised. Some commands will always require root privilege (e.g. apt install, apt remove). Please be reminded that using sudo will require sudoer’s password. Be cautious when using sudo, as you may perform more destructive actions easily. Remember to read and understand what you are doing, and don't copy blindly.
 
 Adding “sudo” in front of a command will give root privileges to the user executing the command.
 Example:
@@ -107,6 +107,16 @@ You will have to login to root user to access those directories.
 
 `cd /boot/efi`
 
+Another tip:
+
+Read the help of `sudo`. It has some interesting features.
+
+For example: 
+
+`sudo -i` starts a login session of root. This may be useful if you find yourself using sudo too often. 
+
+`sudo -e [file]` allows you to edit a file as root with the system's default editor. The default is `vi`. Use EDITOR=[editor] to set the editor used here.
+
 ### cd 
 The cd command stands for “change directory”. It is one of the most commonly used commands. 
 
@@ -121,6 +131,12 @@ Changing to directory “/usr/bin/” using absolute path
 Falling back to parent directory
 
 `cd ..`
+
+Tip:
+
+Going back to the home directory is as simple as:
+
+`cd`
 
 Note: 
 Use tab to autocomplete if there is 1 option. Double tab to show all options when there are more than 2.
